@@ -1,7 +1,7 @@
 ---
 title:          "Fine-Grained Alignment Network for Zero-Shot Cross-Modal Retrieval"
 date:           2025-2-28 00:01:00 +0800
-selected:       true
+selected:       false
 pub:            "ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM, CCF-B)"
 pub_date:       "2025"
 
