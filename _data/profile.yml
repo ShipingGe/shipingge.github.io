@@ -3,8 +3,8 @@ secondary_name: "葛士平"
 navbar_name: "Shiping Ge"
 
 positions:
-- logo: /assets/images/badges/nju-emblem-purple.jpg  # Logo is optional
-  name: PhD Student, Nanjing University
+- logo: /assets/images/badges/njupt.png  # Logo is optional
+  name: Tenure-Track Associate Professor, NJUPT
 # - name: Position 2 without logo
 
 
